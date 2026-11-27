@@ -20,8 +20,7 @@ All content is free and open to anyone. If you are interested and want to join, 
 ### Next Talk
 
 
-19.11.2026 3PM CET **[Herilalaina Rakotoarison](https://herilalaina.github.io/)**: *An Open-Source Training Dataset for Foundation Models for Hyperparameter Optimization*
-
+03.12.2026 3PM CET **[Richard Cornelius Suwandi](https://richardcsuwandi.github.io/)**: *Automated Model Discovery via Open-Ended Program Evolution*
 
 ### Join the Talks
 

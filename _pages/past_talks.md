@@ -9,6 +9,8 @@ nav_order: 5
 
 ## 2026
 
+[Herilalaina Rakotoarison](https://herilalaina.github.io/) (University of Helsinki) - An Open-Source Training Dataset for Foundation Models for Hyperparameter Optimization [(video)](https://youtu.be/mdmenhGr9Vg?si=uCXg5qgt_vXkIv3U)
+
 [Eliahu Horwitz](https://horwitz.ai) (CMU) - What Can We Learn from a Million Models? [(video)](https://youtu.be/-ICb_htEzyY?si=EHKoYqAMZ3ivPbtr)
 
 [Amir Balef](https://www.balef.me/) (TU Dortmund) - Is One Layer Enough? Understanding Inference Dynamics in Tabular Foundation Models [(video)](https://youtu.be/P0-52ooKVuE)

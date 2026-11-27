@@ -12,22 +12,12 @@ See our [calendar](https://calendar.google.com/calendar/embed?src=automlseminar%
 
 ---------
 
+**December 3rd 3:00pm CET - [Richard Cornelius Suwandi](https://richardcsuwandi.github.io/)**
 
-**November 19th 3:00pm CET - [Herilalaina Rakotoarison](https://herilalaina.github.io/)**
+Title: Automated Model Discovery via Open-Ended Program Evolution
 
-Title: An Open-Source Training Dataset for Foundation Models for Hyperparameter Optimization
+Abstract: AutoML typically searches over a human-designed space of hyperparameters, architectures, or model components. But what if the search space itself is the bottleneck? In this talk, I will present Kernel Autoresearch (Kernaut), a framework that uses coding agents and quality-diversity search to discover new model structures, with Gaussian process kernel functions as a testbed. Fixed kernel grammars guarantee validity but limit discovery to predefined building blocks, while unrestricted programs are expressive but unreliable. In our stress tests, 22–58% of LLM-generated kernels that pass initial numerical checks fail at other scales or dimensions. Kernaut uses construction contracts to guarantee validity, a quality-diversity archive to preserve high-performing kernels with distinct behaviors, and novelty screening to encourage functionally new ideas. The resulting kernels encode reusable inductive biases that transfer to unseen black-box optimization and scientific prediction tasks without further agent calls. I will conclude by discussing how this approach could move AutoML beyond automating the selection of human-designed models to automating the discovery of entirely new ones.
 
-Abstract: 
-
-Most hyperparameter optimization methods require extensive tuning of their own hyperparameters, often limiting their ability to generalize across different benchmark families. Foundation models for hyperparameter optimization that learn optimization principles from a large collection of optimization trajectories offer a promising alternative, with the potential to outperform manually designed methods across diverse problem classes. However, prior work has either relied on non-public datasets or on purely synthetic data, limiting reproducibility and generalization to real-world problems. As a result, progress in this area has been constrained by the lack of large-scale, real-world, publicly available pre-training data. We introduce BBO-Pile, the first open-source dataset comprising over 500K optimization trajectories evaluated across 3,095 different hyperparameter optimization tasks and global optimization problems for different optimizers, which represents by far the largest public dataset for this task. Using this dataset, we train a family of foundation models at multiple scales, ranging from 2M to 80M parameters and from 200M to 2B training tokens, and study their scaling behavior with respect to compute. Our results demonstrate that large-scale pre-training is a viable and effective approach to imitate hyperparameter optimization methods, paving the way for future research in this direction.
-
----------
-
-**December 3rd 3:00pm CET - [Hannan Mahadik](https://github.com/HannanJaved)**
-
-Title: TBA
-
-Abstract: TBA
 
 ---------
 
