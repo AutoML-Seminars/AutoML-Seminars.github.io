@@ -20,7 +20,7 @@ All content is free and open to anyone. If you are interested and want to join, 
 ### Next Talk
 
 
-03.12.2026 3PM CET **[Richard Cornelius Suwandi](https://richardcsuwandi.github.io/)**: *Automated Model Discovery via Open-Ended Program Evolution*
+14.01.2027 3PM CET **[Zhiliang Chen](https://chenzhiliang94.github.io/home/)**: *Efficiently Estimating Optimal Hyperparameter Scaling Laws through Power-Law Entropy Search*
 
 ### Join the Talks
 

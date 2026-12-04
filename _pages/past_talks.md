@@ -9,6 +9,8 @@ nav_order: 5
 
 ## 2026
 
+[Richard Cornelius Suwandi](https://richardcsuwandi.github.io/) (CUHK-Shenzhen) - Automated Model Discovery via Open-Ended Program Evolution [(video)](https://youtu.be/RES-Oe_RsU0?si=Hw1Z3xXDT0WL6CRU)
+
 [Herilalaina Rakotoarison](https://herilalaina.github.io/) (University of Helsinki) - An Open-Source Training Dataset for Foundation Models for Hyperparameter Optimization [(video)](https://youtu.be/mdmenhGr9Vg?si=uCXg5qgt_vXkIv3U)
 
 [Eliahu Horwitz](https://horwitz.ai) (CMU) - What Can We Learn from a Million Models? [(video)](https://youtu.be/-ICb_htEzyY?si=EHKoYqAMZ3ivPbtr)

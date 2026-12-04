@@ -12,15 +12,6 @@ See our [calendar](https://calendar.google.com/calendar/embed?src=automlseminar%
 
 ---------
 
-**December 3rd 3:00pm CET - [Richard Cornelius Suwandi](https://richardcsuwandi.github.io/)**
-
-Title: Automated Model Discovery via Open-Ended Program Evolution
-
-Abstract: AutoML typically searches over a human-designed space of hyperparameters, architectures, or model components. But what if the search space itself is the bottleneck? In this talk, I will present Kernel Autoresearch (Kernaut), a framework that uses coding agents and quality-diversity search to discover new model structures, with Gaussian process kernel functions as a testbed. Fixed kernel grammars guarantee validity but limit discovery to predefined building blocks, while unrestricted programs are expressive but unreliable. In our stress tests, 22–58% of LLM-generated kernels that pass initial numerical checks fail at other scales or dimensions. Kernaut uses construction contracts to guarantee validity, a quality-diversity archive to preserve high-performing kernels with distinct behaviors, and novelty screening to encourage functionally new ideas. The resulting kernels encode reusable inductive biases that transfer to unseen black-box optimization and scientific prediction tasks without further agent calls. I will conclude by discussing how this approach could move AutoML beyond automating the selection of human-designed models to automating the discovery of entirely new ones.
-
-
----------
-
 **January 14th 2027 3:00pm CET - [Zhiliang Chen](https://chenzhiliang94.github.io/home/)**
 
 Title: Efficiently Estimating Optimal Hyperparameter Scaling Laws through Power-Law Entropy Search
